@@ -15,7 +15,7 @@ RUN uv sync --frozen --no-install-project --no-dev --no-build
 
 # Install the project itself
 COPY . .
-RUN uv sync --frozen --no-dev
+RUN uv sync --frozen --no-dev --no-build
 
 # Stage 2: Runtime stage
 FROM python:3.14-alpine AS runtime
